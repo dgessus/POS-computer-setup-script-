@@ -221,4 +221,3 @@ rem remove temp files
 rd /S /Q "C:\Windows\Temp\MySIMEditor"
 
 pause
-echo seeya sucker
